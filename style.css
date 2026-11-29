@@ -1726,3 +1726,47 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .confetti { display: none; }
 }
+
+/* =========================================================================
+   MENU HP  —  pink pastel lembut
+   -------------------------------------------------------------------------
+   Dulu menu di layar kecil berlatar navy dengan tulisan krem.
+   Sekarang pink pastel sangat muda dengan tulisan cokelat tua.
+
+   Blok ini sengaja ditaruh paling bawah supaya menimpa aturan navy
+   yang lama tanpa perlu menghapusnya. Kalau mau dikembalikan ke navy,
+   cukup hapus blok ini.
+   ========================================================================= */
+@media (max-width: 820px) {
+
+  .nav-links {
+    background: #fdeef4;                       /* pink pastel paling muda */
+    border: 2px solid var(--espresso);
+    border-right: none;                        /* menempel ke tepi kanan layar */
+    border-radius: 0 0 0 22px;
+    box-shadow: 0 14px 30px rgba(62, 39, 35, .18);
+  }
+
+  /* tulisan menu: cokelat tua supaya jelas di atas pink muda */
+  .nav-links a {
+    color: var(--espresso);
+    font-weight: 600;
+  }
+
+  /* saat disentuh: hijau tua, warna aksen deMuse */
+  .nav-links a:hover,
+  .nav-links a:active {
+    color: var(--ming);
+  }
+
+  /* halaman yang sedang dibuka ditandai garis bawah */
+  .nav-links a.active {
+    color: var(--ming);
+    text-decoration-color: var(--ming);
+  }
+
+  /* garis hamburger disamakan dengan warna tulisan */
+  .burger div {
+    background: var(--espresso);
+  }
+}
